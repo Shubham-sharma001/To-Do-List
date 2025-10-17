@@ -1,0 +1,10 @@
+.profile{
+    height: 95%;
+    width: 75%;
+    border-radius: 20px;
+    border-left: 2px solid rgb(190, 190, 190);
+    padding: 20px;
+}
+.title{
+    font-size: xx-large;
+}

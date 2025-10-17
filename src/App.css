@@ -1,0 +1,10 @@
+.container{
+  width: 80vw;
+  height: 85vh;
+  background-color: #F8F8F8;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}

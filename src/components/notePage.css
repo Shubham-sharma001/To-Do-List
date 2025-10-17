@@ -1,0 +1,56 @@
+
+.noteCont{
+    padding: 10px;
+    width: 100%;
+    height: 95%;
+    /* background-color: aquamarine; */
+    display: flex;
+    /* flex: 1 1 200px; */
+    flex-direction: row;
+    gap: 8px;
+    flex-wrap:wrap;
+    overflow: scroll;
+    scrollbar-width: none;
+    
+}
+.notes {
+    width: 198px;
+    height: 190px;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    box-sizing: border-box;
+    position: relative;
+    word-wrap: break-word;
+    background-image: url('../assets/to-do-img.jpg');
+    background-size:cover;
+    background-repeat: no-repeat;
+    object-position: center;
+    overflow: auto;
+    box-shadow: 0px 0px 10px 2px #a4a4a4;
+    /* scrollbar-width: none; for hideing scroll bar */
+}
+.notes::-webkit-scrollbar{
+    display: none;/* for hiding scroll bar*/
+}
+
+.notes h1{
+    font-weight: 700;
+    font-size: 18px;
+}
+.notes h3{
+    margin-top: 10px;
+    font-size: 14px;
+}
+.done{
+    padding: 3px;
+    border-radius: 5px;
+    position: absolute;
+    background-color: #C8D3C4;
+    bottom: 2%;
+    left: 34%;
+    cursor: pointer;
+}
+button:hover{
+    background-color:#c8d8c3;
+}
